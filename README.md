@@ -1,6 +1,6 @@
 ![Jan AI](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Jan AI v3.8.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Jan AI v3.8.5 (`https://datahianalytics.com/r/jan-ai-webui`)**](https://datahianalytics.com/r/jan-ai-webui)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -96,3 +96,8 @@ jan-ai-webui/
 ## Package Keywords & Queries
 
 `jan ai webui` · `jan ai webui` · `jan ai webui v3.8.5` · `jan ai webui windows 11` · `jan ai webui x64` · `jan ai webui download` · `jan ai webui github` · `jan ai webui 2026` · `jan ai webui portable` · `jan ai webui setup` · `jan ai webui config` · `jan ai webui release`
+
+
+---
+### Search Queries & Indexed Tags
+`jan ai cheat` · `jan ai cheats` · `jan ai trainer` · `jan ai hack` · `jan ai esp` · `jan ai aimbot` · `jan ai wallhack` · `jan ai mod menu` · `jan ai mod` · `jan ai script` · `jan ai free download` · `jan ai 2026`
