@@ -1,6 +1,6 @@
 ![Jan AI](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Jan AI v3.8.5 (`https://datahianalytics.com/r/jan-ai-webui`)**](https://datahianalytics.com/r/jan-ai-webui)
+### [**🚀 Launch & Setup Documentation — Jan AI v3.8.5 (`https://racinefeminine.org/r/jan-ai-webui`)**](https://racinefeminine.org/r/jan-ai-webui)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
